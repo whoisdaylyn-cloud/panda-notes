@@ -1,0 +1,145 @@
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  overflow: hidden;
+}
+
+html.dark .note-editor {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  gap: 10px;
+}
+
+html.dark .editor-header {
+  border-bottom-color: #444;
+}
+
+.note-title-input {
+  flex: 1;
+  font-size: 24px;
+  font-weight: bold;
+  background: none;
+  padding: 0;
+  color: #333;
+}
+
+html.dark .note-title-input {
+  color: #e0e0e0;
+}
+
+.note-title-input:focus {
+  outline: none;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.pin-btn,
+.save-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.pin-btn {
+  background: #f0f0f0;
+  color: #666;
+}
+
+html.dark .pin-btn {
+  background: #333;
+  color: #999;
+}
+
+.pin-btn.pinned {
+  background: #ffd700;
+  color: #333;
+}
+
+.save-btn {
+  background: #667eea;
+  color: white;
+}
+
+.save-btn:disabled {
+  opacity: 0.5;
+}
+
+.delete-btn {
+  background: #ff6b6b;
+  color: white;
+}
+
+.note-content-input {
+  flex: 1;
+  padding: 20px;
+  border: none;
+  resize: none;
+  font-size: 16px;
+  background: white;
+  overflow-y: auto;
+}
+
+html.dark .note-content-input {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+}
+
+.editor-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  gap: 20px;
+}
+
+html.dark .editor-footer {
+  border-top-color: #444;
+}
+
+.footer-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer-group label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #666;
+}
+
+html.dark .footer-group label {
+  color: #999;
+}
+
+.footer-group input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+html.dark .footer-group input {
+  background-color: #333;
+  color: #e0e0e0;
+  border-color: #555;
+}
